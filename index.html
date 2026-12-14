@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CUSTOS NATURAE — Environmental Protection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside>
+      <div class="brand"><div class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.8"><path d="M12 21V9M12 13c-4.5 0-7-2.5-7-7 4.5 0 7 2.5 7 7Zm0-2c4.5 0 7-2.5 7-7-4.5 0-7 2.5-7 7Z"/></svg></div><span>CUSTOS NATURAE</span></div>
+      <nav>
+        <button class="nav-item active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Overview</span></button>
+        <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2"/></svg><span>Reports</span></button>
+        <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h18M3 12h18M3 18h18"/></svg><span>Analytics</span></button>
+        <button class="nav-item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg><span>Community</span></button>
+      </nav>
+      <div class="side-bottom"><div class="eco-card"><b>AI Monitoring</b><p>System performance is optimal</p><button id="viewInsights">View insights</button></div><div class="profile"><div class="avatar">MP</div><div><b>Mega Pillars</b><span>Administrator</span></div></div></div>
+    </aside>
+
+    <main>
+      <div class="topbar"><div class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="searchInput" placeholder="Search reports..."></div><button class="icon-btn menu-btn" id="menuButton" aria-label="Open menu">☰</button><button class="icon-btn" id="notificationButton" aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9ZM10 21h4"/></svg></button><button class="primary" id="newReport"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg><span>New report</span></button></div>
+      <div class="heading"><div><h1 id="pageTitle">Environmental Overview</h1><p id="pageSubtitle">Monitor environmental risks and community reports</p></div><div class="status-filter"><button class="active">Today</button><button>Week</button><button>Month</button></div></div>
+
+      <div id="homeView" class="app-view active-view">
+        <section class="stats">
+          <div class="stat"><div class="stat-top"><div class="stat-icon green"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21V9M12 13c-4.5 0-7-2.5-7-7 4.5 0 7 2.5 7 7Zm0-2c4.5 0 7-2.5 7-7-4.5 0-7 2.5-7 7Z"/></svg></div><span class="trend">+12%</span></div><div class="value">1,284</div><div class="label">Active reports</div></div>
+          <div class="stat"><div class="stat-top"><div class="stat-icon orange"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 3 21h18L12 3Z"/><path d="M12 9v5M12 17v.2"/></svg></div><span class="trend">+8%</span></div><div class="value">342</div><div class="label">Needs review</div></div>
+          <div class="stat"><div class="stat-top"><div class="stat-icon blue"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></div><span class="trend">+24%</span></div><div class="value">856</div><div class="label">Resolved this month</div></div>
+          <div class="stat"><div class="stat-top"><div class="stat-icon red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-5.2 7-12a7 7 0 1 0-14 0c0 6.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2"/></svg></div><span class="trend">+5%</span></div><div class="value">96</div><div class="label">Critical threats</div></div>
+        </section>
+
+        <section class="grid">
+          <div class="card"><div class="card-head"><h2>Report locations</h2><a href="#">View full map →</a></div><div class="map-wrap"><div class="map"><div class="river"></div><div class="road"></div><div class="road2"></div><div class="pin redp one"></div><div class="pin orangep two"></div><div class="pin greenp three"></div><div class="pin redp four"></div><div class="pin orangep five"></div><div class="map-label one-l"><b>Illegal dumping</b>High risk</div><div class="map-label two-l"><b>Deforestation</b>Medium risk</div></div></div></div>
+          <div class="card"><div class="card-head"><h2>Recent alerts</h2><a href="#">View all</a></div><div class="alerts">
+            <div class="alert"><div class="thumb forest"></div><div><b>Deforestation detected</b><p>Green Valley · 12 min ago</p></div><span class="badge high">High</span></div>
+            <div class="alert"><div class="thumb water"></div><div><b>Water pollution</b><p>East River · 28 min ago</p></div><span class="badge high">High</span></div>
+            <div class="alert"><div class="thumb waste"></div><div><b>Illegal waste disposal</b><p>North Ridge · 1 hr ago</p></div><span class="badge medium">Medium</span></div>
+            <div class="alert"><div class="thumb forest"></div><div><b>Habitat disturbance</b><p>Pine Reserve · 3 hrs ago</p></div><span class="badge low">Low</span></div>
+          </div></div>
+        </section>
+
+        <section class="card lower table-card"><div class="card-head table-head"><h2>Latest community reports</h2><a href="#">View all reports</a></div><table class="table"><thead><tr><th>Report</th><th>Location</th><th>Category</th><th>AI confidence</th><th>Status</th><th>Submitted</th></tr></thead><tbody id="reportsTableBody">
+          <tr><td><div class="report-name"><div class="mini-thumb"></div><b>Forest clearing</b></div></td><td>Green Valley</td><td>Deforestation</td><td>94%</td><td><span class="status">Needs review</span></td><td>12 min ago</td></tr>
+          <tr><td><div class="report-name"><div class="mini-thumb"></div><b>Oil spill near creek</b></div></td><td>East River</td><td>Water pollution</td><td>89%</td><td><span class="status review">Investigating</span></td><td>28 min ago</td></tr>
+          <tr><td><div class="report-name"><div class="mini-thumb"></div><b>Dumped materials</b></div></td><td>North Ridge</td><td>Waste disposal</td><td>82%</td><td><span class="status resolved">Resolved</span></td><td>1 hr ago</td></tr>
+        </tbody></table></section>
+      </div>
+
+      <div id="reportsView" class="app-view">
+        <h2>Reports</h2>
+        <p>Manage and review environmental reports submitted by the community.</p>
+        <!-- Add content for reports view here -->
+      </div>
+
+      <div id="analyticsView" class="app-view">
+        <h2>Analytics</h2>
+        <p>View analytics data and insights on environmental trends.</p>
+        <!-- Add content for analytics view here -->
+      </div>
+
+      <div id="communityView" class="app-view">
+        <h2>Community</h2>
+        <p>Engage with the community and view community-driven reports.</p>
+        <!-- Add content for community view here -->
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop" id="modal">
+    <div class="modal">
+      <div class="card-head"><h2>Create environmental report</h2><button class="secondary" id="closeModal" aria-label="Close">×</button></div>
+      <div class="modal-body">
+        <label class="upload" for="photoInput">
+          <div><b id="uploadTitle">Upload environmental photo</b><br><span id="uploadHint">PNG or JPG · AI analysis will begin automatically</span></div>
+        </label>
+        <input type="file" id="photoInput" accept="image/png,image/jpeg" hidden>
+        <div class="form-row">
+          <div class="field"><label for="issueCategory">Issue category</label><select id="issueCategory"><option>Deforestation</option><option>Water pollution</option><option>Waste disposal</option><option>Soil degradation</option><option>Habitat destruction</option></select></div>
+          <div class="field"><label for="reportLocation">Location</label><div class="location-field"><input id="reportLocation" placeholder="Address or coordinates"><button type="button" id="useGPS">GPS</button></div></div>
+        </div>
+        <div class="field" style="margin-top:12px"><label for="reportDescription">Description</label><textarea id="reportDescription" placeholder="Describe what you observed..."></textarea></div>
+      </div>
+      <div class="modal-actions"><button class="secondary" id="cancelModal">Cancel</button><button class="primary" id="submitReport">Submit report</button></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="reportDetailsModal">
+    <div class="modal report-details-modal">
+      <div class="card-head"><h2>Report details</h2><button class="secondary" id="closeReportDetailsModal" aria-label="Close">×</button></div>
+      <div class="modal-body">
+        <div class="report-detail"><b>Issue category:</b> <span id="detailCategory"></span></div>
+        <div class="report-detail"><b>Location:</b> <span id="detailLocation"></span></div>
+        <div class="report-detail"><b>Description:</b> <span id="detailDescription"></span></div>
+        <div class="report-detail"><b>AI confidence:</b> <span id="detailConfidence"></span></div>
+        <div class="report-detail"><b>Status:</b> <span id="detailStatus"></span></div>
+        <div class="report-detail"><b>Submitted:</b> <span id="detailSubmitted"></span></div>
+      </div>
+      <div class="modal-actions"><button class="secondary" id="closeReportDetails">Close</button></div>
+    </div>
+  </div>
+
+  <script>
+    const modal = document.getElementById('modal');
+    const reportDetailsModal = document.getElementById('reportDetailsModal');
+    const aside = document.querySelector('aside');
+
+    function openModal() {
+      modal.classList.add('open');
+      document.getElementById('issueCategory').focus();
+    }
+
+    function closeModal() {
+      modal.classList.remove('open');
+    }
+
+    function openReportDetailsModal(report) {
+      document.getElementById('detailCategory').textContent = report.category;
+      document.getElementById('detailLocation').textContent = report.location;
+      document.getElementById('detailDescription').textContent = report.description;
+      document.getElementById('detailConfidence').textContent = report.confidence;
+      document.getElementById('detailStatus').textContent = report.status;
+      document.getElementById('detailSubmitted').textContent = report.submitted;
+      reportDetailsModal.classList.add('open');
+    }
+
+    function closeReportDetails() {
+      reportDetailsModal.classList.remove('open');
+    }
+
+    function toast(message) {
+      let panel = document.getElementById('toast');
+      if (!panel) {
+        panel = document.createElement('div');
+        panel.id = 'toast';
+        panel.className = 'toast';
+        document.body.appendChild(panel);
+      }
+      panel.textContent = message;
+      panel.classList.add('show');
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => panel.classList.remove('show'), 2600);
+    }
+
+    document.getElementById('newReport').addEventListener('click', openModal);
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    document.getElementById('cancelModal').addEventListener('click', closeModal);
+    modal.addEventListener('click', event => { if (event.target === modal) closeModal(); });
+
+    document.getElementById('photoInput').addEventListener('change', event => {
+      const file = event.target.files[0];
+      if (file) {
+        document.getElementById('uploadTitle').textContent = file.name;
+        document.getElementById('uploadHint').textContent = 'Photo ready for AI analysis';
+        document.querySelector('.upload').style.backgroundImage = `linear-gradient(rgba(247,250,248,.72),rgba(247,250,248,.72)),url('${URL.createObjectURL(file)}')`;
+        document.querySelector('.upload').style.backgroundSize = 'cover';
+        document.querySelector('.upload').style.backgroundPosition = 'center';
+      }
+    });
+
+    document.getElementById('useGPS').addEventListener('click', () => {
+      const locationInput = document.getElementById('reportLocation');
+      if (!navigator.geolocation) {
+        toast('GPS is not supported by this browser.');
+        return;
+      }
+      toast('Getting your location...');
+      navigator.geolocation.getCurrentPosition(position => {
+        locationInput.value = `${position.coords.latitude.toFixed(5)}, ${position.coords.longitude.toFixed(5)}`;
+        toast('GPS location added.');
+      }, () => toast('Location access was unavailable.'), { enableHighAccuracy: true });
+    });
+
+    document.getElementById('submitReport').addEventListener('click', () => {
+      const location = document.getElementById('reportLocation').value.trim();
+      const category = document.getElementById('issueCategory').value;
+      const description = document.getElementById('reportDescription').value.trim() || 'Community environmental report';
+      if (!location) {
+        document.getElementById('reportLocation').focus();
+        toast('Please add the report location.');
+        return;
+      }
+      const reportRow = document.createElement('tr');
+      reportRow.innerHTML = `<td><div class="report-name"><div class="mini-thumb"></div><b>${description.substring(0, 28)}</b></div></td><td>${location}</td><td>${category}</td><td>Pending</td><td><span class="status">Needs review</span></td><td>Just now</td>`;
+      document.getElementById('reportsTableBody').prepend(reportRow);
+      reportRow.style.cursor = 'pointer';
+      reportRow.addEventListener('click', () => openReportDetailsModal({ category, location, description, confidence: 'Analyzing', status: 'Needs review', submitted: 'Just now' }));
+      closeModal();
+      document.getElementById('reportLocation').value = '';
+      document.getElementById('reportDescription').value = '';
+      toast(`${category} report submitted for AI analysis.`);
+    });
+
+    document.querySelectorAll('.nav-item').forEach((button, index) => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.nav-item').forEach(item => item.classList.remove('active'));
+        button.classList.add('active');
+        document.querySelectorAll('.app-view').forEach(view => view.classList.remove('active-view'));
+        const views = [document.getElementById('homeView'), document.getElementById('reportsView'), document.getElementById('analyticsView'), document.getElementById('communityView')];
+        const titles = ['Environmental Overview', 'Environmental Reports', 'Environmental Analytics', 'Community Network'];
+        const subtitles = ['Monitor environmental risks and community reports', 'Review, filter and verify submitted environmental incidents', 'Track environmental trends and AI monitoring performance', 'Connect with verified environmental guardians'];
+        views[index].classList.add('active-view');
+        document.getElementById('pageTitle').textContent = titles[index];
+        document.getElementById('pageSubtitle').textContent = subtitles[index];
+        document.querySelector('.heading').scrollIntoView({ behavior: 'smooth' });
+        aside.classList.remove('open');
+      });
+    });
+
+    document.getElementById('viewInsights').addEventListener('click', () => {
+      document.querySelector('.stats').scrollIntoView({ behavior: 'smooth' });
+      toast('AI monitoring insights are up to date');
+    });
+
+    document.getElementById('menuButton').addEventListener('click', () => aside.classList.toggle('open'));
+
+    document.getElementById('notificationButton').addEventListener('click', () => {
+      let panel = document.getElementById('notifications');
+      if (!panel) {
+        panel = document.createElement('div');
+        panel.id = 'notifications';
+        panel.className = 'notifications';
+        panel.innerHTML = '<b>Notifications</b><p>2 high-risk reports need review.</p><p>AI analysis completed for 3 reports.</p>';
+        document.querySelector('.topbar').appendChild(panel);
+      }
+      panel.classList.toggle('show');
+    });
+
+    document.querySelectorAll('.status-filter button').forEach(button => {
+      button.addEventListener('click', () => {
+        document.querySelectorAll('.status-filter button').forEach(item => item.classList.remove('active'));
+        button.classList.add('active');
+        toast(`Showing ${button.textContent.toLowerCase()} data`);
+      });
+    });
+
+    document.getElementById('searchInput').addEventListener('input', event => {
+      const term = event.target.value.toLowerCase();
+      document.querySelectorAll('.table tbody tr').forEach(row => {
+        row.style.display = row.textContent.toLowerCase().includes(term) ? '' : 'none';
+      });
+      document.querySelectorAll('.alert').forEach(alert => {
+        alert.style.display = alert.textContent.toLowerCase().includes(term) ? 'grid' : 'none';
+      });
+    });
+
+    document.querySelectorAll('.card-head a').forEach(link => {
+      link.addEventListener('click', event => {
+        event.preventDefault();
+        if (link.textContent.includes('map')) {
+          document.querySelector('.map').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          toast('Displaying all report locations');
+        } else if (link.textContent.includes('alerts')) {
+          document.querySelector('.alerts').scrollIntoView({ behavior: 'smooth', block: 'center' });
+          toast('Showing all recent alerts');
+        } else {
+          document.querySelector('.table-card').scrollIntoView({ behavior: 'smooth' });
+          toast('Showing all community reports');
+        }
+      });
+    });
+
+    document.querySelectorAll('.alert').forEach(alert => {
+      alert.style.cursor = 'pointer';
+      alert.addEventListener('click', () => toast(alert.querySelector('b').textContent));
+    });
+
+    document.querySelectorAll('.table tbody tr').forEach(row => {
+      row.style.cursor = 'pointer';
+      row.addEventListener('click', () => {
+        const report = {
+          category: row.cells[2].textContent,
+          location: row.cells[1].textContent,
+          description: row.cells[0].textContent,
+          confidence: row.cells[3].textContent,
+          status: row.cells[4].textContent,
+          submitted: row.cells[5].textContent
+        };
+        openReportDetailsModal(report);
+      });
+    });
+
+    document.querySelectorAll('.pin').forEach(pin => {
+      pin.style.cursor = 'pointer';
+      pin.addEventListener('click', () => toast('Environmental report location selected'));
+    });
+
+    document.getElementById('closeReportDetailsModal').addEventListener('click', closeReportDetails);
+    document.getElementById('closeReportDetails').addEventListener('click', closeReportDetails);
+
+    document.querySelectorAll('.details-button').forEach(button => {
+      button.addEventListener('click', () => {
+        const card = button.closest('.report-card');
+        openReportDetailsModal({
+          category: card.dataset.category,
+          location: card.dataset.location,
+          description: card.querySelector('h3').textContent,
+          confidence: '94%',
+          status: card.dataset.status,
+          submitted: card.querySelector('p').textContent
+        });
+      });
+    });
+
+    document.getElementById('reportsNewButton')?.addEventListener('click', openModal);
+
+    document.querySelectorAll('.stat').forEach(stat => {
+      stat.style.cursor = 'pointer';
+      stat.addEventListener('click', () => {
+        const label = stat.querySelector('.label').textContent;
+        openReportDetailsModal({ category: label, location: 'Network-wide', description: stat.querySelector('.value').textContent + ' ' + label, confidence: 'Live', status: 'Monitoring', submitted: 'Updated today' });
+      });
+    });
+
+    reportDetailsModal.addEventListener('click', event => { if (event.target === reportDetailsModal) closeReportDetails(); });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        closeModal();
+        aside.classList.remove('open');
+        document.getElementById('notifications')?.classList.remove('show');
+        closeReportDetails();
+      }
+    });
+  </script>
+</body>
+</html>
